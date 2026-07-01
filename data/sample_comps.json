@@ -1,0 +1,62 @@
+[
+  {
+    "address": "18 Oak Ave, Brookline, MA",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1710,
+    "year_built": 1918,
+    "lot_sqft": 4800,
+    "features": ["hardwood floors", "updated bathroom"],
+    "garage": "street parking",
+    "list_price": 1260000,
+    "style": "colonial"
+  },
+  {
+    "address": "77 Beacon Rd, Brookline, MA",
+    "beds": 3,
+    "baths": 1.5,
+    "sqft": 1625,
+    "year_built": 1930,
+    "lot_sqft": 4100,
+    "features": ["hardwood floors", "decorative fireplace"],
+    "garage": "none",
+    "list_price": 1195000,
+    "style": "colonial"
+  },
+  {
+    "address": "9 Cedar Ln, Brookline, MA",
+    "beds": 4,
+    "baths": 2.5,
+    "sqft": 2100,
+    "year_built": 1941,
+    "lot_sqft": 5300,
+    "features": ["renovated kitchen", "hardwood floors", "garage"],
+    "garage": "1-car attached",
+    "list_price": 1425000,
+    "style": "cape"
+  },
+  {
+    "address": "31 Walnut St, Brookline, MA",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1750,
+    "year_built": 1927,
+    "lot_sqft": 3900,
+    "features": ["hardwood floors", "unfinished basement"],
+    "garage": "street parking",
+    "list_price": 1285000,
+    "style": "colonial"
+  },
+  {
+    "address": "55 Linden Pl, Brookline, MA",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1885,
+    "year_built": 1924,
+    "lot_sqft": 5000,
+    "features": ["hardwood floors", "walk-in closet", "updated kitchen"],
+    "garage": "none",
+    "list_price": 1310000,
+    "style": "colonial"
+  }
+]

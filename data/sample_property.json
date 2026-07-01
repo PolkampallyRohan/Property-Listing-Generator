@@ -1,0 +1,19 @@
+{
+  "address": "42 Maple St, Brookline, MA",
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1840,
+  "year_built": 1925,
+  "lot_sqft": 6200,
+  "features": [
+    "renovated kitchen",
+    "hardwood floors",
+    "central ac",
+    "finished basement",
+    "south-facing yard",
+    "walk-in closet"
+  ],
+  "garage": "1-car detached",
+  "list_price": 1295000,
+  "style": "colonial"
+}
